@@ -102,7 +102,7 @@ wasmtimer = { workspace = true, default-features = false, features = ["tokio"] }
 web-sys = { version = "0.3", features = ["Window", "Request", "RequestInit", "Response"] }
 
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-rustls = { workspace = true, optional = true, features = ["aws_lc_rs"] }
+rustls = { workspace = true, optional = true, default-features = false }
 tokio = { workspace = true, default-features = false, features = [
     "macros",
     "io-util",
